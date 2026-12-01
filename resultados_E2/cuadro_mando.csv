@@ -1,0 +1,14 @@
+indicador,valor
+Costo total del plan (CLP),"954,479,338"
+  Producción p·x (CLP),"923,906,793"
+  Costo de planificación: inventario + preparaciones + horas extra + atraso (CLP),"30,572,546"
+  Inventario / Preparaciones / Horas extra / Atraso (% del costo de planificación),59.1 / 34.9 / 6.0 / 0.0
+Nivel de servicio alcanzado: fill rate = 1 − cajas no atendidas a tiempo / demanda (%),100.00
+Nivel de servicio de ciclo esperado con el inventario del plan (%),97.4
+SKU-semana sin atraso (%),100.0
+Inventario medio (cajas) y cobertura (semanas de demanda),"14,633 / 1.06"
+Rotación de inventario (veces en el horizonte / anualizada),12.2 / 49.0
+Utilización media de horas regulares L1 / L2 / MEZ (%),96.7 / 101.8 / 96.0
+Semanas al límite de horas regulares L1 / L2 / MEZ,9 / 12 / 2
+Horas extra totales L1 / L2 / MEZ (h),0.0 / 11.0 / 0.0
+Lotes producidos / CIP envasado / CIP mezcla / cambios de formato,72 / 53 / 28 / 19

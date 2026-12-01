@@ -1,0 +1,9 @@
+escenario,estado,costo total (CLP),cota (CLP),brecha (%),tiempo (s),inventario,atraso,preparacion,deficit_ss,horas_extra,produccion,inventario medio (cajas),atraso (caja·semana),horas extra L1,horas extra L2,horas extra MEZ,Δ costo vs base (CLP),Δ costo vs base (%)
+Mezcla −10 %,"factible, cortado por tiempo sin probar el óptimo",959510813.51,958922498.31,0.06,300.1,18088074.17,0.0,10506800.0,0.0,7009146.72,923906792.62,14646.21,0.0,0.0,12.04,41.2,5031475.15,0.53
+Base,"factible, cortado por tiempo sin probar el óptimo",954479338.37,953990940.3,0.05,300.0,18071516.36,0.0,10660200.0,0.0,1840829.39,923906792.62,14632.81,0.0,0.0,10.96,0.0,0.0,0.0
+Mezcla +10 %,"factible, cortado por tiempo sin probar el óptimo",954256658.45,953584677.67,0.07,300.1,17300236.44,0.0,10889600.0,0.0,2160029.39,923906792.62,14008.29,0.0,0.0,12.86,0.0,-222679.92,-0.02
+NS 90 % todos,"factible, cortado por tiempo sin probar el óptimo",943557338.92,942986749.24,0.06,300.1,16489150.18,0.0,10584200.0,0.0,768171.11,915715817.64,13351.54,0.0,0.0,4.57,0.0,-10921999.45,-1.14
+NS 98 % todos,"factible, cortado por tiempo sin probar el óptimo",976470838.35,975877129.39,0.06,300.1,20949253.25,16722.48,10711000.0,0.0,4195037.96,940598824.66,16962.96,11.94,0.0,22.05,4.05,21991499.99,2.3
+"Quiebre π × 0,5","factible, cortado por tiempo sin probar el óptimo",954467803.05,953663155.36,0.08,300.0,17696085.97,382860.44,10660200.0,0.0,1821864.01,923906792.62,14328.81,546.94,0.0,10.84,0.0,-11535.32,-0.0
+Quiebre π × 2,"factible, cortado por tiempo sin probar el óptimo",954479338.37,953920299.8,0.06,300.0,18071516.36,0.0,10660200.0,0.0,1840829.39,923906792.62,14632.81,0.0,0.0,10.96,0.0,-0.0,-0.0
+Sin horas extra,"factible, cortado por tiempo sin probar el óptimo",960199870.39,956765160.44,0.36,300.1,19506029.67,7173248.1,9613800.0,0.0,0.0,923906792.62,15794.36,5123.75,0.0,0.0,0.0,5720532.02,0.6
