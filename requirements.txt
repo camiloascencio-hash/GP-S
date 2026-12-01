@@ -1,9 +1,10 @@
-# Caso integrador Bebidas del Maipo S.A. · Grupo 7 · versiones fijadas (§9 del enunciado)
-# Python 3.13 (Google Colab, noviembre de 2026). Con estas versiones se ejecutaron de principio a fin
+# Caso integrador Bebidas del Maipo S.A. · Grupo 7 · versiones fijadas
+# Python 3.13 (Google Colab, diciembre de 2026). Con estas versiones se ejecutaron de principio a fin
 # Entrega1_BdM_v2.ipynb y Entrega2_BdM.ipynb. Los cuadernos instalan pulp y highspy en estas versiones
 # si no están; el resto viene preinstalado en Colab.
 #
-# Instalación local:  pip install -r requirements.txt
+# Instalación local:  pip install -r requirements.txt nbconvert ipykernel
+# (nbconvert e ipykernel solo se necesitan para ejecutar el cuaderno desde la terminal; ver el README)
 
 numpy==2.4.6
 pandas==2.2.3
