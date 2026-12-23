@@ -1,0 +1,8 @@
+,CLP,% del total,% sin producción
+Atraso (π·b),0.0,0.0,0.0
+Déficit de stock de seguridad (c_u·u),0.0,0.0,0.0
+Horas extra (c_O·O),1840829.4,0.2,6.0
+Inventario (h·s),18071516.4,1.9,59.1
+Preparaciones (CIP + formato),10660200.0,1.1,34.9
+Producción (p·x),923906792.6,96.8,
+TOTAL,954479338.4,100.0,100.0

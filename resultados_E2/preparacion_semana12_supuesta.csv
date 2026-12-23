@@ -1,0 +1,5 @@
+recurso,familias activas (CIP),horas de CIP,cambios de formato,horas de cambio de formato,horas de preparación (CIP + formato),horas de producción,horas totales,horas regulares,horas extra,tope de horas extra
+L1,3.0,5.7,0.0,0.0,5.7,34.306,40.006,40.0,0.006,8.0
+L2,3.0,5.7,3.0,1.8,7.5,42.967,50.467,48.0,2.467,16.0
+MEZ,3.0,3.6,0.0,0.0,3.6,51.094,54.694,55.0,0.0,10.0
+TOTAL,9.0,15.0,3.0,1.8,16.8,128.367,145.167,143.0,2.473,34.0
