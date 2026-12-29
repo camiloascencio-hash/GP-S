@@ -1,4 +1,0 @@
-trabajo,tipo,sku,día original,día nuevo,inicio original (h),inicio nuevo (h),desplazamiento (h),sentido,fecha comprometida (h),holgura nueva (h)
-OP-003,pedido,NEC-D15,4.0,3,82.4503,64.0806,-18.3697,adelantado,114.0,47.049
-OP-URG,pedido,CIT-L15,,4,,85.2503,,nuevo,110.0,22.7837
-OP-015,pedido,FUN-B30,4.0,4,88.1207,88.2163,0.0956,atrasado,90.0,1.2529

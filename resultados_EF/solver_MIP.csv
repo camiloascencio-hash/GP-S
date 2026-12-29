@@ -1,5 +1,0 @@
-línea,etapa,estado,óptimo,objetivo,cota,brecha_%,nodos,s
-L1,etapa1,Optimal,True,0.0,0.0,0.0,170,3.5
-L1,etapa2,Optimal,True,729723.3362,729723.3362,0.0,18830,79.9
-L2,etapa1,Optimal,True,0.0,0.0,0.0,2341,22.6
-L2,etapa2,Solution limit reached,False,1410123.0769,724206.0205,48.6424,100000,458.6

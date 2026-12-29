@@ -1,8 +1,0 @@
-id,supuesto,valor
-U1,Llegada y fecha comprometida,miércoles 09:00 (hora 57) y viernes 14:00 (hora 110)
-U2,Cantidad,"400 cajas vendibles de CIT-L15 → 412.9 cajas a envasar (ρ = 0.0311), 1.97 h en L2"
-U3,Peso,"5 (multa 130,000 CLP/h), el de los pedidos de Retail A"
-U4,Jarabe,"mezcla desde las 09:00: CIP 1.2 h + 3,727 L (1.62 h) → listo a la hora 59.82"
-U5,Mezcladora,2 CIP + mezcla = 4.02 h; holgura de la semana 12: 7.6 h → 0.00 h extra
-U6,Lo ya hecho,"todo trabajo cuya preparación empezó antes de las 09:00 queda fijo (sin interrupción, S4)"
-U7,Costo de la interrupción,"Δ (multa + limpiezas + cambios de formato + horas extra) de las líneas, más la limpieza de la mezcladora"

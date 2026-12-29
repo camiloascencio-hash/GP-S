@@ -1,4 +1,0 @@
-,Σ w_j T_j,pedidos atrasados,N.º de CIP (incl. cierre),horas de preparación,horas extra,multa (CLP),preparación (CLP),horas extra (CLP),costo de líneas (CLP),mezcladora (CLP),costo total (CLP),costo de la interrupción (CLP),¿factible?
-Original (sin urgente),0.0,0.0,7.0,14.6,6.42,0.0,1061200.0,1078646.41,2139846.41,0.0,2139846.41,0.0,sí
-Reprogramado con el MIP,0.0,0.0,8.0,15.6,9.39,0.0,1135200.0,1576933.45,2712133.45,177600.0,2889733.45,749887.04,sí
-Urgente insertado sin reordenar,0.0,0.0,8.0,15.6,9.39,0.0,1135200.0,1576933.45,2712133.45,177600.0,2889733.45,749887.04,sí

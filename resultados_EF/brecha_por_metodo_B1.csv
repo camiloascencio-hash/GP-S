@@ -1,7 +1,0 @@
-método,preparación (h),horas extra,Σ w_j T_j,CIP,supuesto E2 (h),brecha (h),veces lo supuesto
-ATCS,23.8,14.4851,0.0,11,13.2,10.6,1.803
-Campañas,13.2,11.33,107.1036,6,13.2,0.0,1.0
-Campañas + inserción,16.4,9.1502,0.0,8,13.2,3.2,1.2424
-EDD,31.6,22.8751,0.0,16,13.2,18.4,2.3939
-Modelo exacto (MIP),14.6,6.4205,0.0,7,13.2,1.4,1.1061
-WSPT,33.2,23.7635,21.6237,17,13.2,20.0,2.5152
