@@ -1,0 +1,38 @@
+{
+  "semana_focal": 12,
+  "fecha_lunes_focal": "2026-12-14",
+  "origen_tiempo": "lunes 14/12/2026 00:00; d_j = (día − 1) × 24 + hora",
+  "horas_preparacion_E2": 16.8,
+  "huella_programa_E2": "21ded625444b16c83f537c795bd4483a4bc88d56a9ffedb1c49bc80046d9d198",
+  "que_se_secuencia": "programa congelado de la E2 dividido en lotes (un lote por pedido + uno para inventario por SKU)",
+  "sha256_E2": {
+    "programa_semana12_congelado.csv": "21ded625444b16c83f537c795bd4483a4bc88d56a9ffedb1c49bc80046d9d198",
+    "preparacion_semana12_supuesta.csv": "5f67186ce6a5a1e2979249ebb64ee2b3bdb63a85d2f308bc13c7d73c99fb9135",
+    "config_modelo_E2.json": "f48cde14ac60f1551d0dd7a747d92a9e7e97077e54e7b2075546665505a1b3a0",
+    "plan_MIP_semana12_entera.csv": "1927455b26c36201e5c34bc7c78abf4d77605cc8c23e7bfc89efc73449b30d2f",
+    "plan_MIP_cajas_envasadas.csv": "fb31e52aab15ca6ddc9d6b9f5ff333913c83170e45e04d1ff4670602f6b8d0aa",
+    "datos_sku.csv": "31ed88440daf72628842d0b414c21b387a3d8556fcacd7bb12cdf422f6eb2b52",
+    "datos_capacidad.csv": "9fd7e24245dbebe4f7c4008945ac8b216531b0268205077b074719a60dcbbc5d",
+    "matriz_cip_envasado_horas.csv": "3fae728b39c6ea395588bdb4bb63227ae3eb59807773f1264d6842af99425d7e",
+    "matriz_cip_envasado_costo.csv": "e608f08898673dbec5a187c4113b39df29d9d0153d8f32d72324d34c79e3212a",
+    "pedidos_firmes_semana12_detalle.csv": "c973af5a19f588192c4f4869b4e132f60bc0dab8b06f0cef0337e0d35dc4629b",
+    "comprobaciones_parteA.csv": "7ea4feb860d1b5e26f8c2b1fde5b330a38fee568b932926513d3ecdbf2165dba"
+  },
+  "sha256_datos": {
+    "compromisos_semana_focal.csv": "c973af5a19f588192c4f4869b4e132f60bc0dab8b06f0cef0337e0d35dc4629b",
+    "setups_cip.csv": "22eedfc8ac5d918d5117119d4193a6231a1a8e9514d0a9cf620288a4630bab21",
+    "capacidad_horizonte.csv": "3085e32cfdfecbeaf5c343aba481fa752d9a7eb09c7e1768235a9ded3f7ada34",
+    "maestro_sku.csv": "23fa78966c5db09a8cf3c69949c3d38664a3e472fb48e1f16e81b20568d18cbf"
+  },
+  "pendientes_parte_A": [
+    "Estado inicial de las líneas",
+    "Calendario de turnos",
+    "Mezcladora en la semana 12",
+    "Fecha y peso de los lotes para inventario"
+  ],
+  "versiones": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  }
+}
