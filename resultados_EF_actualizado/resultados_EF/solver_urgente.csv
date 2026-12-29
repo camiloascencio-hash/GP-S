@@ -1,0 +1,3 @@
+línea,etapa,estado,óptimo,objetivo,cota,brecha_%,nodos,s
+L2,etapa1,Optimal,True,0.0,0.0,0.0,15,0.6
+L2,etapa2,Optimal,True,1982410.1148,1982410.1148,0.0,1,0.2

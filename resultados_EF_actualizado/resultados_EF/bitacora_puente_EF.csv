@@ -1,0 +1,12 @@
+archivo,chequeo,resultado,observacion
+compromisos_semana_focal.csv,Peso y multa,multa = 26.000 CLP/h × peso en los 15 pedidos,El peso w_j y la multa ordenan igual: minimizar Σ w_j T_j equivale a minimizar la multa total (× 26.000)
+compromisos_semana_focal.csv,Días comprometidos,"días [np.int64(2), np.int64(3), np.int64(4), np.int64(5)]",Se lee el día 1 como lunes 14/12/2026 (la semana focal empieza el lunes); no hay pedidos para el lunes
+compromisos_semana_focal.csv,Horas comprometidas,"['10:00', '14:00', '18:00']","Fecha comprometida d_j = (día − 1) × 24 + hora, en horas desde el lunes 00:00"
+setups_cip.csv,Asimetría,"{'CIT→FUN / FUN→CIT': '1.0 / 2.4 h', 'CIT→NEC / NEC→CIT': '1.0 / 2.8 h', 'FUN→NEC / NEC→FUN': '1.4 / 2.8 h'}",La matriz es asimétrica: el orden de las familias cambia las horas de limpieza (§2.3)
+setups_cip.csv,Cambio de formato,No viene en el CSV,"Se toma del enunciado §2.3: {'L1': 0.4, 'L2': 0.6} h, 38,000 CLP por cambio, sin CIP"
+setups_cip.csv,Estado inicial de las líneas,No viene en los datos (qué familia quedó el viernes de la semana 11),"PENDIENTE: se define en la Parte A (p. ej., líneas limpias el lunes)"
+capacidad_horizonte.csv,Semana 12,L1 40 + 8 h extra; L2 48 + 16 h extra; mezcla 55 + 10 h extra; sin mantenciones,"Son horas por semana, no un calendario"
+capacidad_horizonte.csv,Calendario de turnos,"Los datos dan horas por semana, no qué días ni a qué hora se trabaja","PENDIENTE: §8 A.2 pide calendario de turnos. calidad_llenado.csv muestra turnos A (06–14), B (14–22) y C (22–06); L1 aparece en A y B, L2 en A, B y C. Se define en la Parte A, consistente con 40 h (L1) y 48 h (L2) regulares"
+capacidad_horizonte.csv,Mezcladora en la semana 12,La E2 supuso lead time de jarabe de 1 semana: el jarabe de la semana 12 se mezcla en la 11,PENDIENTE: §8 A.1 dice que las líneas están alimentadas por una mezcladora compartida; definir en la Parte A cómo entra al modelo
+programa_semana12_congelado.csv,Qué se secuencia,"El programa congelado de la E2: 20 lotes (15 pedidos y 5 para inventario), 14,856 cajas y 77.3 h de envasado",Decidido: §7.3 dice que la EF pone a prueba el programa congelado; los pedidos dan las fechas (§8 A.2)
+programa_semana12_congelado.csv,Fecha y peso de los lotes para inventario,Sin cliente esperando en la semana,"PENDIENTE: se definen en la Parte A, ítem 2 (p. ej., fecha al final de la semana y peso bajo)"

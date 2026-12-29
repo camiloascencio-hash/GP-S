@@ -1,0 +1,5 @@
+queja,decisión,el número,cuánto cuesta equivocarse (CLP por trimestre),de dónde sale
+1. Merma que no cuadra,Volumen al que se ajusta la llenadora de L1,500.3 mL (hoy 505.7 mL),3240801.28,E1: recuperable.csv
+2. Dos planes,Demanda con que se planifica,"179,214 cajas en 13 semanas",2253164.91,E1: cifras_clave.csv; E2: stock_seguridad.csv
+2. Dos planes,Plan de producción,"un plan de 13 semanas, no uno por semana",18265236.25,E2: comparacion_MIP_vs_referencia.csv
+3. El plan no calza con el programa,Horas de limpieza y formato de la semana 12 (L1 + L2),14.6 h (el plan suponía 13.2 h),938590.0,EF: desconexion_resumen_B4.csv

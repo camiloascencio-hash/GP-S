@@ -1,0 +1,2 @@
+corrida,estado,objetivo (CLP),cota (CLP),brecha (CLP),nodos,s,costo que promete (CLP),costo ejecutado (CLP)
+"plan corregido, vuelta 1",Optimal,954459766.3932,954309820.9034,149945.4898,29294,788.7,954495373.0698,954440649.3592
